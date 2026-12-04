@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Scraper virtual environment
+/scraper/.venv/
+/scraper/output/
+**/__pycache__/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
